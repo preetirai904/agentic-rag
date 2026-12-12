@@ -1,0 +1,12 @@
+[
+  {"question": "Why does RAG reduce hallucinations?", "source": "retrieval_augmented_generation.md", "keywords": ["evidence", "retrieved"]},
+  {"question": "What chunk size and overlap is a good starting point?", "source": "retrieval_augmented_generation.md", "keywords": ["300 words", "overlap"]},
+  {"question": "How does Reciprocal Rank Fusion combine result lists?", "source": "vector_search.md", "keywords": ["rank", "60"]},
+  {"question": "What is BM25 good at compared to embeddings?", "source": "vector_search.md", "keywords": ["names", "rare"]},
+  {"question": "What does Maximal Marginal Relevance do?", "source": "vector_search.md", "keywords": ["diversity", "relevance"]},
+  {"question": "What is the ReAct pattern for AI agents?", "source": "ai_agents.md", "keywords": ["reasoning", "acting"]},
+  {"question": "What is the Model Context Protocol?", "source": "ai_agents.md", "keywords": ["standard", "tools"]},
+  {"question": "Why is observability important for agents in production?", "source": "ai_agents.md", "keywords": ["trace"]},
+  {"question": "How is Mean Reciprocal Rank calculated?", "source": "llm_evaluation.md", "keywords": ["rank", "first relevant"]},
+  {"question": "What is faithfulness in RAG evaluation?", "source": "llm_evaluation.md", "keywords": ["supported", "context"]}
+]
