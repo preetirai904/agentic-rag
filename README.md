@@ -3,6 +3,9 @@
 ![CI](https://github.com/preetirai904/agentic-rag/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://agentic-rag-preeti.streamlit.app)
+
+**🚀 Try the live demo:** https://agentic-rag-preeti.streamlit.app
 
 A production-style **Agentic Retrieval-Augmented Generation (RAG)** system. Four specialised AI agents work together to answer questions over your own documents (PDF, TXT, Markdown) with **cited, fact-checked answers**, and the system **corrects itself** when the evidence is weak.
 
